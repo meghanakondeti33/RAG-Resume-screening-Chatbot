@@ -1,0 +1,26 @@
+# Virtual environments
+rag_env/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Large vector stores
+vectorstore/
+vectorstore-synthetic/
+vectorstore-pdf/
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
