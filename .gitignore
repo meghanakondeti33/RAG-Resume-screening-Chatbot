@@ -1,4 +1,4 @@
-# Virtual environments
+# Virtual env
 rag_env/
 venv/
 env/
@@ -7,18 +7,13 @@ env/
 __pycache__/
 *.pyc
 
-# Environment variables
+# Secrets
 .env
 
-# Large vector stores
-vectorstore/
-vectorstore-synthetic/
-vectorstore-pdf/
-
-# Streamlit
+# Streamlit cache
 .streamlit/
 
-# OS files
+# OS junk
 .DS_Store
 Thumbs.db
 
